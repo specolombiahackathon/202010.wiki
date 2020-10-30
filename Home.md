@@ -15,3 +15,15 @@ Datos de Blind Test:
 * Indique la producción departamental en barriles en el año 2018
 * Cuáles son los departamentos con producción promedio por campo mas variable
 * Cuál es la tasa de declinación promedio mensual (Arps, hyperbolica, b = 0.5) del campo "51CBB05D"
+
+Bonus:
+* Calidad código: orden, comentarios, documentación, metodología
+* Acceder directamente a los archivos oficiales en la web de la ANH
+* Crear base de datos en SQLite (u otro formato)
+* Gráficas de soporte para cada pregunta
+* Interfaz web interactiva, que permita ver los datos oficiales de producción por campo, por contrato, por operadora y por departamento
+* Descifrar las columnas campo, contrato, departamento, operadora de la base de datos de "blind test"
+
+Penalizaciones:
+* Cada modificación del archivo de lectura despues del miercoles 4/11 8:00pm
+* Cada operación de procesamiento de los archivos de "blind test" en el archivo de respuestas
