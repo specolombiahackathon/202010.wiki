@@ -1,7 +1,12 @@
-Bienvenido al Hackathon SPE 202010!
+**Bienvenido al Hackathon SPE 202010!**
 
 Cada equipo debe crear un repositorio privado e incluir como colaborador a `specolombiahackathon`.    
-Para preguntas, abrir o consultar ISSUES en github
+Para preguntas, abrir o consultar ISSUES en github.
+
+
+
+
+***
 
 
 Realice un análisis descriptivo de la producción que le permita responder las siguientes preguntas:
