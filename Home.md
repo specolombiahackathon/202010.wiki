@@ -23,7 +23,7 @@ Datos de Blind Test:
 * Barriles producidos por la operadora "2FE52430" en Febrero 2019 - 2 puntos
 * Indique la producción departamental en barriles en el año 2018 - 2 puntos
 * Cuáles son los departamentos con producción promedio por campo mas variable - 2 puntos
-* Cuál es la tasa de declinación promedio mensual (Arps, hyperbolica, b = 0.5) del campo "51CBB05D" - 2 puntos
+* Cuál es la tasa de declinación promedio mensual (Arps, hiperbólica, b = 0.5) del campo "51CBB05D" - 2 puntos
 
 Bonus:
 * Calidad código: orden, comentarios, documentación, metodología - 3 puntos
