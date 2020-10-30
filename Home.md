@@ -1,0 +1,17 @@
+Welcome to the 202010 SPE Hackathon!
+
+Realice un análisis descriptivo de la producción que le permita responder las siguientes preguntas:
+
+Datos Oficiales:
+* Indique el top 5 de los campos con mayor producción durante el año 2020
+* Indique cuántas y cuáles compañias han reportado producción en más de 5 campos en Casanare en el año 2018
+* Indique los 5 contratos con la más alta producción en MMstb en el año 2018.
+* Ordene de mayor a menor las 10 Operadoras con mayor produccion en el mes de agosto 2019
+* Realice un análisisis comparativo de la producción de los dos primeros trimestres de los años 2019 y 2020. Trimestres: Enero a Marzo, Abril a Junio
+
+Datos de Blind Test:
+* Caudal de producción del campo "1F D2689F", Julio 2019
+* Barriles producidos por la operadora "2FE52430" en Febrero 2019
+* Indique la producción departamental en barriles en el año 2018
+* Cuáles son los departamentos con producción promedio por campo mas variable
+* Cuál es la tasa de declinación promedio mensual (Arps, hyperbolica, b = 0.5) del campo "51CBB05D"
