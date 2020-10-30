@@ -1,6 +1,6 @@
 Bienvenido al Hackathon SPE 202010!
 
-Cada equipo debe crear un repositorio privado e incluir como colaborador a `specolombiahackathon`. 
+Cada equipo debe crear un repositorio privado e incluir como colaborador a `specolombiahackathon`.    
 Para pregunas, abrir o consultar ISSUES en github
 
 
